@@ -30,4 +30,4 @@ autoFetchReceipt | bool    | yes       | If true the SDK will ignore the receipt
 > For more information regarding the business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Resource Events**](Resource Event)
+[**NEXT &nbsp;→**](Resource Event)
