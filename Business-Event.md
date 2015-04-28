@@ -1,0 +1,32 @@
+##Business Events
+
+Business events are used to track real money transactions in-game. Additionally fetch and attach the in-app purchase receipt for purchase validation.
+
+Jailbroken devices can pollute this metric and we therefore provide **receipt validation**. Submit the receipt with the event and the GA servers will then validate the transaction. 
+
+>:information_source: <br>
+> For more information on purchase validation read [here](www.gameanalytics.com) TODO. 
+
+<br>
+To add a business event call the following function:
+``` C#
+GameAnalytics.NewBusinessEvent (string currency, int amount, string itemType, string itemId, string cartType, string receipt, bool autoFetchReceipt)
+```
+<br>
+
+Field            | Type    | Required  | Description
+---------------- | ------- | --------- | -------------
+currency         | string  | yes       | Currency code in ISO 4217 format. (e.g. USD).
+amount           | int     | yes       | Amount in cents (int). (e.g. 99).
+itemType         | string  | yes       | Item Type bought. (e.g. Gold Pack).
+itemId           | string  | yes       | Item bought. (e.g. 1000 gold).
+cartType         | string  | yes       | Cart type.
+receipt          | string  | yes       | Transaction receipt string. (can be null).
+autoFetchReceipt | bool    | yes       | If true the SDK will ignore the receipt parameter and attempt to automatically get the receipt.
+
+<br>
+> :information_source:  
+> For more information regarding the business events go [here](http://www.gameanalytics.com/docs/ga-data/) TODO!.
+
+<br><br>
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Resource Events**](Resource Event)
