@@ -24,7 +24,7 @@ customDimension  | string  | yes       | One of the available dimension values s
 
 <br>
 > :information_source: <br>
-> Read more about custom dimensions [here](http://www.gameanalytics.com/docs/custom-events).
+> Read more about custom dimensions [here](http://www.gameanalytics.com/docs/custom-dimensions).
 
 
 <br><br>
