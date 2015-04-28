@@ -4,9 +4,10 @@ Business events are used to track real money transactions in-game. Additionally 
 
 Jailbroken devices can pollute this metric and we therefore provide **receipt validation**. Submit the receipt with the event and the GA servers will then validate the transaction. 
 
+<!--
 >:information_source: <br>
 > For more information on purchase validation read [here](www.gameanalytics.com) TODO. 
-
+-->
 <br>
 To add a business event call the following function:
 ``` C#
@@ -26,7 +27,7 @@ autoFetchReceipt | bool    | yes       | If true the SDK will ignore the receipt
 
 <br>
 > :information_source:  
-> For more information regarding the business events go [here](http://www.gameanalytics.com/docs/ga-data/) TODO!.
+> For more information regarding the business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Resource Events**](Resource Event)
