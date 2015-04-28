@@ -28,4 +28,4 @@ customDimension  | string  | yes       | One of the available dimension values s
 
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Set Facebook Id**](Set Facebook Id)
+[**NEXT &nbsp;→**](Set Facebook Id)
