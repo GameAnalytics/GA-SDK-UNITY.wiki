@@ -22,4 +22,4 @@ The unique identifier for your game.
 Secret key is used to protect the event traffic sent to the GameAnalytics collectors.
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Settings**](Settings)
+[**NEXT &nbsp;→**](Settings)
