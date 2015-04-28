@@ -6,4 +6,4 @@ For more information on GameAnalytics integration with Playmaker go <a href="htt
 For more information on Playmaker go <a href="http://www.hutonggames.com/">here</a>.
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Folder structure**](Folder structure)
+[**NEXT &nbsp;→**](Folder structure)
