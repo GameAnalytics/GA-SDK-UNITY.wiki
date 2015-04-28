@@ -1,18 +1,21 @@
-![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GameAnalytics Unity SDK
+![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-UNITY
 ==================================
-For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc).
+Documentation for the GameAnalytics SDK for **Unity**.
 
->:warning:  
->Currently the GameAnalytics Unity SDK only supports **iOS**.  
+>:bulb:  
+> Do you have your game registered at the GameAnalytics website?  
+> Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
 
-Quickstart  
-----------------------------------
-Implementing the SDK for the **first time**? Try the <a target="_blank" href="https://guides.gameanalytics.com/content/sdk?page=unity">quickstart guide</a>.  
-Need to **sign up**? Go <a target="_blank" href="https://go.gameanalytics.com/signup">here</a>.
+<br>
+For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.<br>
+If you have any feedback / questions / bugreports then please do not hesitate to [contact](http://support.gameanalytics.com/hc/en-us/requests/new) our friendly support ninjas. :couple: 
 
-Why use GameAnalytics Unity SDK?  
-----------------------------------
-- designed for mobile games
-- analytics is handled in native libraries
+<br>
+> :information_source:<br>
+> The initial release of this Unity SDK include only support for iOS.<br>
+> The prior V1 Unity SDK is still functional and available [here](download.gameanalytics.com/unity/ga_sdk/unity/UnityWrapper.package).<br>
+> Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 
+<br><br>
+[**NEXT &nbsp;→**](Download and Installation)
 
