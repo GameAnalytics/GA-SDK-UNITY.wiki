@@ -19,4 +19,4 @@ facebookId       | string  | yes       | Facebook id of the player.
 -->
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Set Gender**](Set Gender)
+[**NEXT &nbsp;→**](Set Gender)
