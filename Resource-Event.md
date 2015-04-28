@@ -27,4 +27,4 @@ itemId       | string  | yes       | Item id (string max length=16)
 > For more information on the resource event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Progression Events**](Progression Event)
+[**NEXT &nbsp;→**](Progression Event)
