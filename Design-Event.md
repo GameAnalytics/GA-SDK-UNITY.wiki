@@ -15,7 +15,7 @@ eventValue   | float      | no        | Number value of event.
 
 <br>
 > :information_source:  
-> For more information on the design event go [here](http://www.gameanalytics.com/docs/ga-data/) TODO.
+> For more information on the design event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Set Custom Dimension**](Set Custom Dimension)
