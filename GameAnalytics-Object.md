@@ -19,4 +19,4 @@ A GameAnalytics object will be placed in the scene you are currently on (remembe
 
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Configure Xcode**](Configure Xcode)
+[**NEXT &nbsp;→**](Configure Xcode)
