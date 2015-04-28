@@ -15,7 +15,7 @@ message      | string  | yes       | Error message (Optional, can be nil).
 
 <br>
 > :information_source:  
-> For more information on the error event go [here](http://www.gameanalytics.com/docs/ga-data/) TODO.
+> For more information on the error event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Design Events**](Design Event)
