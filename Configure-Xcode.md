@@ -5,7 +5,7 @@ When building your project for Xcode you need to configure some build settings. 
 - libz.dylib
 - libGameAnalytics.a
 
-(TODO insert image showing this)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png)
 
 <br><br>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **About Events**](About Events)
