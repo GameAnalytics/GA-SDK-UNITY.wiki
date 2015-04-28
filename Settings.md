@@ -9,8 +9,8 @@ On the account tab you can **sign up** or **login** to a GameAnalytics account d
 
 Using the login you can easily select from all your registered games and have the keys configured automatically. If you do not have an account you can sign up, and even create a new studio and game through the editor.
 
-> :information_source:
-> Read more [here](Sign up and login) about Sign up and login.
+> :information_source: <br>
+> Read [here](Sign up and login) about signup and login through the editor.
 
 <br>
 ##Setup
