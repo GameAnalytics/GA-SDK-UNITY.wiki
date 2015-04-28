@@ -10,4 +10,4 @@ Events are added to the native queue by calling the appropriate new event static
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Business Events**](Business Event)
+[**NEXT &nbsp;→**](Business Event)
