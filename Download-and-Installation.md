@@ -28,4 +28,4 @@ If the SDK was successfully installed there will be a **GameAnalytics** entry.
 <br>
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Sign up and login**](Sign up and login)
+[**NEXT &nbsp;→**](Sign up and login)
