@@ -1,5 +1,9 @@
 GameAnalytics Unity SDK is available as a **Unity package** or directly from the Github repository.
 
+
+>:information_source: <br>
+> If you are upgrading an older version of GameAnalytics we strongly recommend that you make a clean import by deleting the old version. The Unity package manager only track additive changes and old files can remain and cause errors.
+
 ##Unity package
 Download the latest package directly from our servers.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.package) 
