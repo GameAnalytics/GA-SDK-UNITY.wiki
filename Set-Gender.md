@@ -12,9 +12,11 @@ Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
 gender       | string  | yes       | Gender of the player.
 
+<!--
 <br>
 > :information_source:  
 > For more information on tracking player genders go here link.
+-->
 
 <br><br>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Set Birth Year**](Set Birth Year)
