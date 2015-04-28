@@ -12,10 +12,11 @@ Field            | Type    | Required  | Description
 ---------------- | ------- | --------- | -------------
 facebookId       | string  | yes       | Facebook id of the player.
 
+<!--
 <br>
 > :information_source:  
 > For more information on using the Facebook Id go here link.
-
+-->
 
 <br><br>
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Set Gender**](Set Gender)
