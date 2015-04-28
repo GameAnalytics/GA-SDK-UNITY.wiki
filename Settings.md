@@ -89,4 +89,4 @@ Enable this option to show full verbose log information in native builds. Note t
 
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **GameAnalytics object**](GameAnalytics object)
+[**NEXT &nbsp;→**](GameAnalytics object)
