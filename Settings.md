@@ -16,8 +16,6 @@ Using the login you can easily select from all your registered games and have th
 ##Setup
 In the Setup tab you specify the game keys and the build version. Additionally you can setup Custom Dimensions and Resource Types.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png)
-
 ######Game Key + Secret Key
 The key pair identify your game and is used in all communication with GameAnalytics servers.  
 ######Build
