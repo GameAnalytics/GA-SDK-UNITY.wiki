@@ -19,4 +19,4 @@ birthYear    | int     | yes       | Birth year of the player.
 -->
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Playmaker**](Playmaker)
+[**NEXT &nbsp;→**](Playmaker)
