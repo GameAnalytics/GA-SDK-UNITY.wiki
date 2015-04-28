@@ -77,7 +77,6 @@ You can enable debug output for the **Unity editor** and/or **build**, in additi
 
 The SDK consist of Unity code (C# wrapper) that call code inside a native library (e.g. iOS objective-C). When playing in the editor the native code is not compiled/used. Detailed debug information is **generated from native code**. It is therefore needed to create a Unity build and compile/launch the game in native to get access to detailed debug information.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/unity_mobile_sdk/unity_mobile_sdk_debug_flow_500.png)
 
 ######Info Log Editor
 When playing in the editor you will get output whenever an analytics event is **added from Unity code**. It will **not** submit (from native code) as this part of the SDK is not compiled when playing in the editor. The events are not validated yet and you will therefore not get any errors related to validation or authentication.  
