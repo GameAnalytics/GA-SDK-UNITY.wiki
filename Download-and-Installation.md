@@ -4,7 +4,7 @@ GameAnalytics Unity SDK is available either as a **Unity package** or directly f
 > When upgrading an existing SDK you might need to perform a clean import. <br>
 > Do this by deleting the old version of the package files from your project. The Unity package import can only track additive changes and deprecated files might remain.  
 
-##Unity package
+##Unity package download
 Download the latest package directly from our servers.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.package) 
 
