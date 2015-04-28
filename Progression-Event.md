@@ -21,4 +21,4 @@ score                | int      | no        | The player's score.
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br><br>
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) **Error Events**](Error Event)
+[**NEXT &nbsp;→**](Error Event)
