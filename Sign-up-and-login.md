@@ -16,7 +16,7 @@ After login you can select the relevant studio and game (the SDK automatically s
 ##Manually enter your game keys
 GameAnalytics generate a pair of unique keys during game creation. They can be found in your game settings at go.gameanalytics.com. They need to be specified in the SDK settings. These keys will automatically be added for you, if you went through either the sign up or login process in the Unity editor. Alternatively you can manually specify game keys in the Settings "Setup" tab.
 
-The **game key** is a unique identifier for your game.
+The **game key** is a unique identifier for your game.<br>
 The **secret key** is used to protect event data from being tampered with as it travels to the GameAnalytics servers.
 
 <br><br>
