@@ -1,10 +1,12 @@
 Through the toolbar menu select **Window/GameAnalytics/Select Settings**. A Settings resource will automatically be created for you if it did not already exist.
 
+From the editor you can signup to a GameAnalytics account and create a studio and a game. If you already registered you can login.
+
 ##Sign up
-You can easily create a GameAnalytics account, studio, and game, directly from within Unity. To get started click Sign up from Settings.
+To get signup in the editor click the "Sign up" button in the Settings.
 
 > :information_source:  
-> After a game has been created it can take a few minutes before GameAnalytics will accept events related to this game.
+> After a game has been created it can take a few minutes before GameAnalytics will accept events for that game.
 
 ##Login
 If you already have a GameAnalytics account you can login through Settings.
