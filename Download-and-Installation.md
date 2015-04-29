@@ -8,7 +8,6 @@ GameAnalytics Unity SDK is available either as a **Unity package** or directly f
 Download the latest package directly from our servers.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
 
-######Import
 In the Unity editor go to  **Assets** > **Import Package** > **Custom Package**.  
 Browse to the package location on your hard disk. Leave all the files checked and click “Import”.  
 
@@ -17,8 +16,6 @@ Browse to the package location on your hard disk. Leave all the files checked an
 ##Repository download
 Download all the files directly from the repository. Use the "Download ZIP" button.  
 
-
-######Copy files
 Unzip files and copy them all into the "Assets" folder in your Unity project.
 
 ##Verify installation
