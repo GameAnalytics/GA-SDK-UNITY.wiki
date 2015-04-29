@@ -25,7 +25,6 @@ Unzip files and copy them all into the "Assets" folder in your Unity project.
 After Unity has finished compiling the new files, look in the **Window** menu in the Editor.  
 If the SDK was successfully installed there will be a **GameAnalytics** entry.  
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)  
-<br>
 
 <br><br>
 [**NEXT &nbsp;→**](Sign up and login)
