@@ -15,7 +15,6 @@ Browse to the package location on your hard disk. Leave all the files checked an
 
 ##Repository download
 Download all the files directly from the repository. Use the "Download ZIP" button.  
-
 Unzip files and copy them all into the "Assets" folder in your Unity project.
 
 ##Verify installation
