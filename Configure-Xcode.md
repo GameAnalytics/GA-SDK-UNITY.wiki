@@ -1,6 +1,6 @@
 When building your project for Xcode you need to configure some build settings. In Xcode's "Build Phases" section add the following to "Link Binary With Libraries":
 - AdSupport.framework
-- SystemConfiguration.framework
+- SystemConfiguration.framework (included by Unity by default)
 - libsqlite3.dylib
 - libz.dylib
 - libGameAnalytics.a
