@@ -1,4 +1,4 @@
-Through the toolbar menu select **Window/GameAnalytics/Select Settings**. A Settings resource will automatically be created for you, if it did not already exist.
+Through the toolbar menu select **Window/GameAnalytics/Select Settings**. A Settings resource will automatically be created for you if it did not already exist.
 
 ##Sign up
 You can easily create a GameAnalytics account, studio, and game, directly from within Unity. To get started click Sign up from Settings.
