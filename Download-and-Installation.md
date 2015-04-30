@@ -11,7 +11,7 @@ Download the latest package directly from our servers.
 In the Unity editor go to  **Assets** > **Import Package** > **Custom Package**.  
 Browse to the package location on your hard disk. Leave all the files checked and click “Import”.  
 
-
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/import.png)  
 
 ##Repository download
 Download all the files directly from the repository. Use the "Download ZIP" button.  
