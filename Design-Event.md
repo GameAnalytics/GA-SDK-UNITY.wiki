@@ -10,7 +10,7 @@ GameAnalytics.NewDesignEvent (string eventName, float eventValue)
 
 Field        | Type       | Required  | Description
 ------------ | ---------- | --------- | -------------
-eventName    | string     | yes       | String can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 16. (e.g. segment1:anotherSegment:gold).
+eventName    | string     | yes       | String can consist of 1 to 5 segments. Segments are seperated by ':' and segments can have a max length of 32. (e.g. segment1:anotherSegment:gold).
 eventValue   | float      | no        | Number value of event.
 
 <br>
