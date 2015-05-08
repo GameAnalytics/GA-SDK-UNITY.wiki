@@ -13,7 +13,7 @@ Field        | Type    | Required  | Description
 flowType     | enum    | yes       | Add (source) or substract (sink) resource.
 currency     | string  | yes       | One of the available currencies set in GA_Settings (Setup tab).
 amount       | float   | yes       | Amount sourced or sinked.
-itemType     | string  | yes       | One of the available currencies set in GA_Settings (Setup tab).
+itemType     | string  | yes       | One of the available item types set in GA_Settings (Setup tab).
 itemId       | string  | yes       | Item id (string max length=16)
 
 <br>
