@@ -5,7 +5,7 @@ When building your project for Xcode you need to configure some build settings. 
 - libz.dylib
 - libGameAnalytics.a
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=1)
 
 Note that a Unity game automatically includes other libraries than those listed above.
 
