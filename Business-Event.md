@@ -26,6 +26,20 @@ receipt          | string  | yes       | Transaction receipt string. (can be nul
 autoFetchReceipt | bool    | yes       | If true the SDK will ignore the receipt parameter and attempt to automatically get the receipt.
 
 <br>
+If the receipt is **null** (or is an invalid receipt) and autoFetchReceipt=false then the GA servers will register that amount as **not validated**. 
+
+Business event with auto fetch receipt (iOS7+)
+-------------------------
+Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above for iOS7+.
+
+> :warning:  
+> Using this method on **iOS6.x** devices will cause the business event to be ignored.
+
+``` C#
+ GameAnalytics.NewBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", null, true);
+```
+
+<br>
 > :information_source:  
 > For more information regarding the business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
