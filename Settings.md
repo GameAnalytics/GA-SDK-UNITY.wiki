@@ -33,15 +33,17 @@ Any Custom Dimensions that you use when you send events to GameAnalytics must fi
 Custom Dimensions can be added and/removed from each of the three Custom Dimension lists.
 
 > :information_source:  
-> For more information about Custom Dimensions go here link.
+> For more information about Custom Dimensions go [here](http://www.gameanalytics.com/docs/custom-dimensions).
 
 ######Resource Types
 Any Resource Currencies and Resource Item Types that you use when you send Resource events to GameAnalytics must first be white listed here. If you attempt to use a value which is not specified here that action will be ignored.
 
 Resource Currencies and Resource Item Types can be added and/removed here.
 
+<!--
 > :information_source:  
 > For more information about Resource Types go here link.
+-->
 
 <br>
 ##Advanced
