@@ -8,12 +8,13 @@ GameAnalytics cover general areas.
  - **virtual economy** (resource)
  - **progression**  
   
-But also provide more flexibility in the **design** event.
+But also provide more flexibility in the **design** event specifying custom event id's.
 
-Games are different and therefore the events that will make sense will be different.  
+Games are different! Therefore the events that make sense to track will be different.  
 
 <br>
 > :warning:  
+> Event id's are strings separated by colons defining an event hierarchy - like "kill:robot:large".  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
 > A bad implementation example.  
