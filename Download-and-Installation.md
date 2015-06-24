@@ -1,26 +1,26 @@
 GameAnalytics Unity SDK is available either as a **Unity package** or directly from the Github repository.
 
 > :warning:   
-> When upgrading an existing SDK you might need to perform a clean import. <br>
-> Do this by deleting the old version of the package files from your project. The Unity package import can only track additive changes and deprecated files might remain.  
+> The Unity package importer can only add/update files and deprecated files might remain. If you experience any issues then perform a **clean** import. <br>
+> Do this by deleting the old version of the package files from your project before importing.
 
 ##Unity package download
 Download the latest package directly from our servers.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
 
 In the Unity editor go to  **Assets** > **Import Package** > **Custom Package**.  
-Browse to the package location on your hard disk. Leave all the files checked and click “Import”.  
+Browse to the package location on your hard disk.  
+Leave all the files checked and click “Import”.  
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/import.png)  
 
 ##Repository download
-Download all the files directly from the repository. Use the "Download ZIP" button.  
+You can also download all the files directly from the repository. Use the "Download ZIP" button.  
 Unzip files and copy them all into the "Assets" folder in your Unity project.
 
 ##Verify installation
-After Unity has finished compiling the new files, look in the **Window** menu in the Editor.  
-If the SDK was successfully installed there will be a **GameAnalytics** entry.  
+Look in the **Window** menu in the Editor and there will be a **GameAnalytics** entry.  
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)  
-
+Unity might need a few seconds to process the new files before the menu show up.
 <br><br>
 [**NEXT &nbsp;→**](Sign up and login)

@@ -5,7 +5,11 @@ SETUP
 - [Sign up and login](Sign up and login)  
 - [Settings](Settings)
 - [GameAnalytics object](GameAnalytics object)
-- [Configure Xcode](Configure Xcode)
+
+PLATFORM BUILDS
+----------------------------------
+- [iOS Build](iOS Build)
+- [Android Build](Android Build)
 
 ADDING EVENTS
 ----------------------------------
@@ -26,6 +30,6 @@ ADDITIONAL CALLS
 Extras
 ----------------------------------
 - [Playmaker](Playmaker)
-- [Folder structure](Folder structure)
+- [Unity Script (JS)](Unity Script (JS))
 
 <hr>

@@ -1,12 +1,20 @@
 ## About Events
 
-If you want to track any kind of custom data using GameAnalytics you will have to implement your own events. Fortunately, the process of implementing an event with GameAnalytics is very easy (one line of code).
+An event should be added when **an important action** is happening in your game.
+Some very frequent events should be aggregated locally (sum) during a level and then submitted in one event (like coin pickups). 
+    
+GameAnalytics cover general areas.
+ - **monetization** (business)
+ - **virtual economy** (resource)
+ - **progression**  
+  
+But also provide more flexibility in the **design** event.
 
-Events are added to the native queue by calling the appropriate new event static function on the GameAnalytics class, as described in the following sections for each type of event.
+Games are different and therefore the events that will make sense will be different.  
 
 <br>
 > :information_source:  
-> Please read our guide on [how to structure your events](http://www.gameanalytics.com/docs/ga-data/).<br>
+> Read more about events [here](http://www.gameanalytics.com/docs/ga-data/).<br>
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
 <br><br>

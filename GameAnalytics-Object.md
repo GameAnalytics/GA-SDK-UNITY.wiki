@@ -19,4 +19,4 @@ A GameAnalytics object will be placed in the scene you are currently on (remembe
 
 
 <br><br>
-[**NEXT &nbsp;→**](Configure Xcode)
+[**NEXT &nbsp;→**](iOS Build)

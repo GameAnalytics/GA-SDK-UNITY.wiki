@@ -12,7 +12,7 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 
 <br>
 > :information_source:<br>
-> The initial release of this Unity SDK include only support for iOS.<br>
+> This release of the Unity SDK include only support for **iOS** and **Android**.<br>
 > The prior V1 Unity SDK is still functional and available [here](http://download.gameanalytics.com/unity/UnityWrapper.unitypackage).<br>
 > Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 

@@ -11,7 +11,7 @@ GameAnalytics.NewErrorEvent (GA_Error.GAErrorSeverity severity, string message)
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
 severity     | enum    | yes       | Severity of error (critical, debug, error, info, warning).
-message      | string  | yes       | Error message (Optional, can be nil).
+message      | string  | yes       | Error message (Optional, can be null).
 
 <br>
 > :information_source:  

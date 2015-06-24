@@ -1,4 +1,4 @@
-## Folder structure
+## Changing folder structure
 
 You can switch the folder structure in the Unity SDK between default C# structure and a JS (Unity script) structure.
 
