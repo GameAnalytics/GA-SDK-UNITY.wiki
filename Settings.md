@@ -38,11 +38,26 @@ Recommended to use a 3 digit version like [major].[minor].[patch]
 During gameplay it is possible to set values for 3 different custom dimensions. For each **custom dimension** it is needed specify a whitelist. You cannot set a **custom dimension** value unless it is specified here first.
 
 > :information_source:  
+<<<<<<< HEAD
 > For more information about **custom dimensions** go [here](http://www.gameanalytics.com/docs/custom-dimensions).
+=======
+> For more information about Custom Dimensions go [here](http://www.gameanalytics.com/docs/custom-dimensions).
+>>>>>>> 6973fb16aba3711ebb6d46db9f90ad82ed99e6f5
 
 <br>
 ######Resource Types
+<<<<<<< HEAD
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
+=======
+Any Resource Currencies and Resource Item Types that you use when you send Resource events to GameAnalytics must first be white listed here. If you attempt to use a value which is not specified here that action will be ignored.
+
+Resource Currencies and Resource Item Types can be added and/removed here.
+
+<!--
+> :information_source:  
+> For more information about Resource Types go here link.
+-->
+>>>>>>> 6973fb16aba3711ebb6d46db9f90ad82ed99e6f5
 
 <br>
 ##Advanced
