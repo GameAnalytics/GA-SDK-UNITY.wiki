@@ -4,7 +4,7 @@ Progression events are used to measure player progression in the game. They foll
 
 To add a progression event call the following function:
 ``` C#
-GameAnalytics.NewProgressionEvent (GA_Progression.GAProgressionStatus progressionStatus, string progression01, string progression02)
+GameAnalytics.NewProgressionEvent(GA_Progression.GAProgressionStatus progressionStatus, string progression01, string progression02, string progression03, int score)
 ```
 <br>
 
