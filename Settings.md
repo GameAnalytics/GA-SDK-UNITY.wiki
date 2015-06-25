@@ -15,7 +15,7 @@ On the account tab you can **sign up** or **login** to a GameAnalytics account d
 In the Setup tab you specify the **game keys** and the **build** version.  
 Additionally you can configure available **custom dimensions** and **resource types**.
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png?)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/setup.png?1=1)
 
 <br>
 ######Game Key + Secret Key
