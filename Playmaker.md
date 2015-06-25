@@ -6,4 +6,4 @@ For more information on GameAnalytics integration with Playmaker go <a href="htt
 For more information on Playmaker go <a href="http://www.hutonggames.com/">here</a>.
 
 <br><br>
-[**NEXT &nbsp;→**](Folder structure)
+[**NEXT &nbsp;→**](Unity Script (JS))
