@@ -16,6 +16,10 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 > The prior V1 Unity SDK is still functional and available [here](http://download.gameanalytics.com/unity/UnityWrapper.unitypackage).<br>
 > Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 
+<br>
+> :warning:<br>
+> Only Android v4.1.x and up are supported at the moment. We are currently working on a fix to support Android 4.0.x and down to 2.3.3.
+
 <br><br>
 [**NEXT &nbsp;→**](Download and Installation)
 
