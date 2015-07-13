@@ -17,8 +17,8 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 > Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 
 <br>
-> :warning:<br>
-> Only Android v4.1.x and up are supported at the moment. We are currently working on a fix to support Android 4.0.x and down to 2.3.3.
+> :information_source:<br>
+> For Unity 4.6.x Android support you need to unzip the .zip file located under the Plugins/Andoid folder.
 
 <br><br>
 [**NEXT &nbsp;→**](Download and Installation)
