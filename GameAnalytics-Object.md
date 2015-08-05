@@ -32,7 +32,12 @@ Therefore when submitting events from GameObjects in Unity it is recommended to 
 If an event is submitted before initialize then the log will output something like this.
 ```shell
 Warning/GameAnalytics: Could not add design event: Datastore not initialized
-```
+``` 
+ 
+<br>
+> :information_source:
+> Read more about Unity execution order [here](http://docs.unity3d.com/Manual/ExecutionOrder.html). 
+
 
 <br><br>
 [**NEXT &nbsp;→**](iOS Build)
