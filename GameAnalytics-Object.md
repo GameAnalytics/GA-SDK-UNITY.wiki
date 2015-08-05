@@ -17,6 +17,22 @@ A GameAnalytics object will be placed in the scene you are currently on (remembe
 > Make sure only one GameAnalytics object exists in your entire game.  
 > It will not be destroyed upon scene changes.  
 
+<br>
+##When to log events?
+
+Unity provide the GameObject methods called [awake and start](https://unity3d.com/learn/tutorials/modules/beginner/scripting/awake-and-start).  
+First all GameObjects get the **awake** call. When every awake is done then all GameObjects get the **start** call.  
+<br>
+<u>The execution order for each is not fixed</u>.  
+<br>
+The GameAnalytics settings GameObject is initializing in the **awake** method, but other GameObjects could have had their awake call happen before this.  
+
+Therefore when submitting events from GameObjects in Unity it is recommended to do this after (or inside) the **start** method. This will ensure everything is ready.
+
+If an event is submitted before initialize then the log will output something like this.
+```shell
+Warning/GameAnalytics: Could not add design event: Datastore not initialized
+```
 
 <br><br>
 [**NEXT &nbsp;→**](iOS Build)
