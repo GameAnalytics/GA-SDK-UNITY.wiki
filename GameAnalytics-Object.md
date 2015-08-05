@@ -35,7 +35,7 @@ Warning/GameAnalytics: Could not add design event: Datastore not initialized
 ``` 
  
 <br>
-> :information_source:
+> :information_source:  
 > Read more about Unity execution order [here](http://docs.unity3d.com/Manual/ExecutionOrder.html). 
 
 
