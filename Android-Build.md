@@ -11,9 +11,5 @@ This will resolve any error related to **google_play_services_version**.
 - google-play-services_lib (folder with files)  
 - android-support-v4.jar
 
-<br>
-> :information_source:  
-> For Android a special **Business Event** is used. It will validate in-app purchases from the Google Play Store. To learn more about Business Events go [here](Business Event).
-
 <br><br>
 [**NEXT &nbsp;→**](About Events)
