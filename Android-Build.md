@@ -8,8 +8,8 @@ To build for Android using Unity 4.6.x it is needed to **unzip** the file locate
 This will resolve any error related to **google_play_services_version**.
 
 #####Zip file contents
-- google-play-services_lib.jar
-- android-support-v4 (folder with files)  
+- google-play-services_lib (folder with files)  
+- android-support-v4.jar
 
 <br>
 > :information_source:  
