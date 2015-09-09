@@ -1,5 +1,5 @@
 ##Unity 5
-Unity 5 can build the SDK for the Android platform without any modification. Make sure your Android keys are setup correctly under the [Settings](Settings#setup) Setup tab.  
+Unity 5 can build the SDK for the Android platform without any modification.
 <br>
 
 ##Unity 4.6.x
