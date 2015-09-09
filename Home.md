@@ -16,10 +16,6 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 > The prior V1 Unity SDK is still functional and available [here](http://download.gameanalytics.com/unity/UnityWrapper.unitypackage).<br>
 > Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 
-<br>
-> :information_source:<br>
-> For Unity 4.6.x Android support you need to unzip the .zip file located under the Plugins/Andoid folder.
-
 <br><br>
 [**NEXT &nbsp;→**](Download and Installation)
 
