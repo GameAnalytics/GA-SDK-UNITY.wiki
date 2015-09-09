@@ -18,7 +18,7 @@ and the last line with
 and then you should be good to go.
 
 # Manual configuration
-If you are not using Unity 5 then you need to configure build settings manually. In Xcode go to the configuration section called **Build Phases** and locate the **Link Binary With Libraries**. Add the following.
+If you are not using Unity 5 (or the process above) then you need to configure build settings manually. In Xcode go to the configuration section called **Build Phases** and locate the **Link Binary With Libraries**. Add the following.
 
 - AdSupport.framework
 - SystemConfiguration.framework (included by Unity by default)
