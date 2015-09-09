@@ -35,7 +35,7 @@ If you are not using Unity 5 (or the process above) then you need to configure b
 > :warning: <br>
 > Are you deploying **testflight** builds?  
 > Please note that every launch of a testflight game will **generate a new user**. This is due to how testflight is simulating certain device identifiers. A **testflight** game will register the same user as a "New User" each time the game is launched.<br>
-> Once it is deployed to the app store (or run locally on an actual device) it will track users metrics correctly.
+> Once it is deployed to the app store (or run locally on an actual device) it will track user metrics correctly.
 
 <br><br>
 [**NEXT &nbsp;→**](Android Build)
