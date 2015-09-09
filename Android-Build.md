@@ -3,7 +3,7 @@ Unity 5 can build the SDK for the Android platform without any modification. Mak
 <br>
 
 ##Unity 4.6.x
-To build for Android using Unity 4.6.x is is needed to **unzip** the file located in **Plugins/Android /unity-4.6-support.zip**. The contents should be placed **directly** in the **Plugins/Android folder**.  
+To build for Android using Unity 4.6.x it is needed to **unzip** the file located in **Plugins/Android /unity-4.6-support.zip**. The contents should be placed **directly** in the **Plugins/Android folder**.  
 
 This will resolve any error related to **google_play_services_version**.
 
