@@ -80,7 +80,7 @@ The SDK consist of Unity code (C# wrapper) that call code inside some native lib
 
 ######Info Log Editor
 When playing in the editor you will get output whenever an event is **added from Unity code**. It will **not** submit (from native code) as this part of the SDK is not compiled when playing in the editor. The events are not validated yet and you will therefore not get any errors related to validation or authentication.  
-> :information_source:
+> :information_source:  
 > Use editor debugging when implementing events into your game to verify events are called at the correct place and with the intended data.
 
 <br>
