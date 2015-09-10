@@ -77,11 +77,11 @@ The SDK is designed to be as silent as possible and use few resources. You will 
 
 The SDK consist of Unity code (C# wrapper) that call code inside some native libraries (iOS / Android). When playing in the editor the native code is **not** compiled/used. To get the detailed console output  **generated from native code** it is needed to compile/launch the game in native.
 
-
+<br>
 ######Info Log Editor
 When playing in the editor you will get output whenever an event is **added from Unity code**. It will **not** submit (from native code) as this part of the SDK is not compiled when playing in the editor. The events are not validated yet and you will therefore not get any errors related to validation or authentication.  
 > :information_source:  
-> Use editor debugging when implementing events into your game to verify events are called at the correct place and with the intended data.
+> Use editor debugging when implementing events into your game to verify events are called at the correct place/time and with the intended data.
 
 <br>
 ######Info Log Build
