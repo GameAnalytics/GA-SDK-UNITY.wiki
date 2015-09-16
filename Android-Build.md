@@ -27,5 +27,10 @@ and:
 <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
 ```
 
+##Conflicting Google Play Services library
+If you are using other plugins which include their own Google Play Services library then you may get build errors.
+
+A popular example of this is if you're including the **Chartboost** SDK. In this case it should work to delete the "google-play-services_lib" folder which was added when importing the Charboost SDK package.
+
 <br><br>
 [**NEXT &nbsp;→**](About Events)
