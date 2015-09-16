@@ -33,8 +33,8 @@ If you are using other plugins which include their own Google Play Services libr
 A popular example of this is if you're including the **Chartboost** SDK. In this case it should work to delete the "google-play-services_lib" folder which was added when importing the Charboost SDK package.
 
 Another option is to delete the following two files that comes with the GameAnalytics SDK:
-play-services-analytics-7.5.0<br>
-play-services-base-7.5.0
+- play-services-analytics-7.5.0
+- play-services-base-7.5.0
 
 <br><br>
 [**NEXT &nbsp;→**](About Events)
