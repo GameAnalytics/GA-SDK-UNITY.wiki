@@ -23,7 +23,9 @@ If you are using other plugins which have their own AndroidManifest.xml file the
 
 and:
 
+``` C#
 <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
+```
 
 <br><br>
 [**NEXT &nbsp;→**](About Events)
