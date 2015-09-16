@@ -35,6 +35,8 @@ A popular example of this is if you're including the **Chartboost** SDK. In this
 Another option is to delete the following two files that comes with the GameAnalytics SDK:
 - play-services-analytics-7.5.0
 - play-services-base-7.5.0
+This approach should work with any plugin that includes the Google Play Services library.
+
 
 <br><br>
 [**NEXT &nbsp;→**](About Events)
