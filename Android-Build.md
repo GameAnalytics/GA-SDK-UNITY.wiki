@@ -11,5 +11,17 @@ This will resolve any error related to **google_play_services_version**.
 - google-play-services_lib (folder with files)  
 - android-support-v4.jar
 
+##Merging AndroidManifest
+If you are using other plugins which have their own AndroidManifest.xml file then you may get build errors. You can delete the AndroidManifest that comes with the GameAnalytics SDK, as long as you include the following in the AndroidManifest you are using:
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+and:
+
+<meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
+
 <br><br>
 [**NEXT &nbsp;→**](About Events)
