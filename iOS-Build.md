@@ -23,11 +23,11 @@ If you are not using Unity 5 (or the process above) then you need to configure b
 
 - AdSupport.framework
 - SystemConfiguration.framework (included by Unity by default)
-- libsqlite3.dylib
-- libz.dylib
+- libsqlite3.tbd
+- libz.tbd
 - libGameAnalytics.a
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=1)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=2)
 
 > :information_source:  
 > A Unity game will automatically include additional libraries that are not listed above.
