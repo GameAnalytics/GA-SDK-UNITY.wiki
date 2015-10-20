@@ -4,7 +4,7 @@ This is only supported in Unity 5 in Xcode7+
 
 
 # Build script - Unity 4.6
-The XCode API is only directly included in Unity 5 but the XCode API is actually packaged with Unity 4.6 you just need to copy **UnityEditor.iOS.Extensions.Xcode** into the plugins folder. Under Mac OS X it found at _/Applications/Unity/Unity.app/Contents/PlaybackEngines/iossupport_ and under Windows it is found at _C:\Program Files\Unity\Editor\Data\PlaybackEngines\iossupport_ (both assuming you installed Unity at the default location). The last thing you need to do is open the GA_PostprocessBuild.cs file (located under GameAnalytics/Editor) and comment out the first line with
+The XCode API is only directly included in Unity 5 but the XCode API is actually packaged with Unity 4.6 you just need to copy **UnityEditor.iOS.Extensions.Xcode** into the plugins folder. Under Mac OS X it found at _/Applications/Unity/Unity.app/Contents/PlaybackEngines/iossupport_ and under Windows it is found at _C:\Program Files\Unity\Editor\Data\PlaybackEngines\iossupport_ (both assuming you installed Unity at the default location). The last thing you need to do is open the GA_PostprocessBuild.cs file (located under GameAnalytics/Editor) and comment out the first line with&hellip;
 
 ``` C#
 #if !UNITY_4_6
@@ -15,8 +15,6 @@ and the last line with
 ``` C#
 #endif
 ```
-
-and then you should be good to go.
 
 # Manual configuration
 If you are not using Unity 5 (or the process above) then you need to configure build settings manually. In Xcode go to the configuration section called **Build Phases** and locate the **Link Binary With Libraries**. Add the following.
