@@ -17,7 +17,7 @@ and the last line with
 ```
 
 # Manual configuration
-If you are not using Unity 5 (or the process above) then you need to configure build settings manually. In Xcode go to the configuration section called **Build Phases** and locate the **Link Binary With Libraries**. Add the following.
+If you are not using Unity 5 (or the process above) then you need to configure build settings manually. In Xcode go to the configuration section called **Build Phases** and locate the **Link Binary With Libraries**. Add the following for Xcode7 (using the .tbd libraries).
 
 - AdSupport.framework
 - SystemConfiguration.framework (included by Unity by default)
