@@ -25,7 +25,7 @@ If you are not using Unity 5 (or the process above) then you need to configure b
 - libz.tbd
 - libGameAnalytics.a
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocaching=4)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=7)
 
 > :information_source:  
 > A Unity game will automatically include additional libraries that are not listed above.
