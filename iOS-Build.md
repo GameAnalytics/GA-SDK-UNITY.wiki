@@ -1,6 +1,7 @@
-# Build script - Unity 5
+# Build script - Unity 5 / Xcode7
 A Unity build-script (GameAnalytics → Editor → GA_PostprocessBuild.cs) will configure the generated Xcode project automatically during the build phase.  
-This is only supported in Unity 5.
+This is only supported in Unity 5 in Xcode7+
+
 
 # Build script - Unity 4.6
 The XCode API is only directly included in Unity 5 but the XCode API is actually packaged with Unity 4.6 you just need to copy **UnityEditor.iOS.Extensions.Xcode** into the plugins folder. Under Mac OS X it found at _/Applications/Unity/Unity.app/Contents/PlaybackEngines/iossupport_ and under Windows it is found at _C:\Program Files\Unity\Editor\Data\PlaybackEngines\iossupport_ (both assuming you installed Unity at the default location). The last thing you need to do is open the GA_PostprocessBuild.cs file (located under GameAnalytics/Editor) and comment out the first line with
