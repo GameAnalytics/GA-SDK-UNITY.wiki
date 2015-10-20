@@ -1,6 +1,6 @@
 # Build script - Unity 5 / Xcode7
 A Unity build-script (GameAnalytics → Editor → GA_PostprocessBuild.cs) will configure the generated Xcode project automatically during the build phase.  
-This is only supported in Unity 5 in Xcode7+
+This is only supported in Unity 5 (supporting the post-build) and Xcode7+ (using the .tbd libraries).
 
 
 # Build script - Unity 4.6
