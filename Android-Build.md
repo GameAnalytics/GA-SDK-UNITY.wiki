@@ -17,7 +17,6 @@ If you are using other plugins which have their own AndroidManifest.xml file the
 ``` C#
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
 
@@ -26,6 +25,14 @@ and:
 ``` C#
 <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" /> 
 ```
+
+<br>
+```xml
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+```
+
+>:bulb:
+> WRITE_EXTERNAL_STORAGE is not needed anymore when using v2.3.1 and above. On API Level 19 and above context.getExternalCacheDir() is used (or else context.getCacheDir() if no external storage is available). If you want to use context.getExternalCacheDir() for API Level 18 and below you have to add the write permission or else it will just use context.getCacheDir().
 
 ##Conflicting Google Play Services library
 If you are using other plugins which include their own Google Play Services library then you may get build errors.
