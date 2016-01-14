@@ -45,7 +45,7 @@ currency         | string  | Currency code in ISO 4217 format. | USD
 amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
-cartType         | string  | The game location of the purchase. | EndOfLevel
+cartType         | string  | The game location of the purchase.<br>Max 10 unique values. | EndOfLevel
 
 <br>
 
