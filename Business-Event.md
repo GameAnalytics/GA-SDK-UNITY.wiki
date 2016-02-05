@@ -2,7 +2,6 @@
 
 Business events are used to track in-app purchases with real money.
 
-<br>
 > :information_source:  
 > Mobile games can be hacked and distributed illegally.  
 > Hacking an app will often involve faking/simulating all purchase requests. This will result in several Business events being sent to GameAnalytics for transactions that never occurred.
