@@ -8,7 +8,6 @@ Business events are used to track in-app purchases with real money.
 >  
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.
 
-<br>
 >:warning: <br>
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation abd requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
