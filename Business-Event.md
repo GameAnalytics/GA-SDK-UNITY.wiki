@@ -1,4 +1,3 @@
-<br>
 ## Business Events (with validation)
 
 Business events are used to track in-app purchases with real money.
