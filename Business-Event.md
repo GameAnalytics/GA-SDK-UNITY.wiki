@@ -2,11 +2,6 @@
 
 Business events are used to track in-app purchases with real money.
 
-Add a business event without receipt validation.
-``` C#
-GameAnalytics.NewBusinessEvent (string currency, int amount, string itemType, string itemId, string cartType)
-```
-
 <br>
 > :information_source:  
 > Mobile games can be hacked and distributed illegally.  
