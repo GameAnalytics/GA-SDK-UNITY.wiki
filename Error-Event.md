@@ -4,7 +4,7 @@ Used to track custom error events in the game. You can group the events by sever
 
 To add a custom error event call the following function:
 ``` C#
-GameAnalytics.NewErrorEvent (GA_Error.GAErrorSeverity severity, string message)
+GameAnalytics.NewErrorEvent (GAErrorSeverity severity, string message)
 ```
 <br>
 
