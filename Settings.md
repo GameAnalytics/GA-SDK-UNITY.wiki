@@ -58,8 +58,14 @@ The SDK will automatically generate a user id and this is perfectly fine for alm
 
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime.
 
+Use the following piece of code to set the custom user id:
+``` c-sharp
+ GameAnalytics.SetCustomId("user1234567879");
+```
+
 > :information_source:  
 > When using custom id you need to remember GameAnalytics will first be fully initialized when you have set the custom id. No events can be sent before GameAnalytics is fully initialized. 
+
 
 <br>
 ######Submit Errors
