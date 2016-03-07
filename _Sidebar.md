@@ -2,6 +2,7 @@
 SETUP
 ----------------------------------
 - [Download and Installation](Download and Installation)
+- [iOS and tvOS fix](iOS and tvOS fix)
 - [Sign up and login](Sign up and login)  
 - [Settings](Settings)
 - [GameAnalytics object](GameAnalytics object)
