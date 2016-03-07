@@ -23,4 +23,4 @@ Look in the **Window** menu in the Editor and there will be a **GameAnalytics** 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)  
 Unity might need a few seconds to process the new files before the menu show up.
 <br><br>
-[**NEXT &nbsp;→**](iOS / tvOS tweak)
+[**NEXT &nbsp;→**](iOS and tvOS fix)
