@@ -1,6 +1,6 @@
 The Unity SDK support both **iOS** and **tvOS**.  
 
-However Unity (at the moment) **does not** set the correct platform when including the tvOS files. This can result in the following error when building for both iOS and tvOS.
+However sometimes Unity **does not** set the correct platform when including the tvOS files. This can result in the following error when building for both iOS and tvOS.
 
 ``` terminal
 duplicate symbol _OBJC_CLASS_$_GameAnalytics in: 
