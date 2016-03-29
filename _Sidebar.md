@@ -31,6 +31,5 @@ ADDITIONAL CALLS
 Extras
 ----------------------------------
 - [Playmaker](Playmaker)
-- [Unity Script (JS)](Unity Script (JS))
 
 <hr>
