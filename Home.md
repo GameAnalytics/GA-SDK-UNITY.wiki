@@ -14,7 +14,6 @@ If you have any feedback / questions / bugreports then please do not hesitate to
 > :information_source:<br>
 > This release of the Unity SDK include support for **iOS**, **tvOS** and **Android**.<br>
 > The prior V1 Unity SDK is still functional and available [here](http://download.gameanalytics.com/unity/UnityWrapper.unitypackage).<br>
-> Read [more](http://www.gameanalytics.com/update/) about our launch of the new events (V2).
 
 <br><br>
 [**NEXT &nbsp;→**](Download and Installation)
