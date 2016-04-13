@@ -41,10 +41,14 @@ During gameplay it is possible to set values for 3 different custom dimensions. 
 > For more information about **custom dimensions** go [here](http://www.gameanalytics.com/docs/custom-dimensions).
 
 <br>
-######Resource Types
+######Resource Currency and Item Types
 When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/custom_dimensions_and_resources.png)
+
+<br>
+>:information_source:  
+> Each **resource currency** string should only contain [A-Za-z] characters.  
 
 <br>
 ##Advanced
