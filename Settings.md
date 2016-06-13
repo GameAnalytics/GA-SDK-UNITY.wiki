@@ -67,6 +67,10 @@ Use the following piece of code to set the custom user id:
  GameAnalytics.SetCustomId("user1234567879");
 ```
 
+Or via Blueprint like this:
+
+TODO: insert image here
+
 > :information_source:  
 > When using custom id you need to remember GameAnalytics will first be fully initialized when you have set the custom id. No events can be sent before GameAnalytics is fully initialized. 
 
