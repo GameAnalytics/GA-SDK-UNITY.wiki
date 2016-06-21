@@ -5,8 +5,11 @@ GameAnalytics Unity SDK is available either as a **Unity package** or directly f
 > Do this by deleting the old version of the package files from your project before importing.
 
 ##Unity package download
-Download the latest package directly from our servers.  
+Download the latest package for Unity 5 directly from our servers.  
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
+
+Download the latest package for Unity 4.6.x directly from our servers.  
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY_4.unitypackage) 
 
 In the Unity editor go to  **Assets** > **Import Package** > **Custom Package**.  
 Browse to the package location on your hard disk.  
