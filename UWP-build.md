@@ -1,1 +1,1 @@
-UWP build
+Remember to add InternetClient capability under Player Settings in Unity.
