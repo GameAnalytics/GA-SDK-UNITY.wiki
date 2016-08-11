@@ -76,6 +76,7 @@ If enabled manual session handling will be enabled automatically just before ini
  GameAnalytics.SetEnabledManualSessionHandling(true);
 ```
 
+<br>
 Read more about sessions [here](Session Handling) including **manual session handling**.
 
 <br>
