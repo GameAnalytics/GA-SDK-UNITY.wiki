@@ -72,7 +72,3 @@ This is what happens when the session is starting or ending.
  1. Stop the periodic activation of submitting queued events.
  2. Add a session_end event.
  3. Submit queued events.
-
-
-<br>
-[**NEXT &nbsp;→**](Event Queue)
