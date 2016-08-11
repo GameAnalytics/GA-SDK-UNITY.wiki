@@ -71,8 +71,12 @@ Use the following piece of code to set the custom user id:
 > When using custom id you need to remember GameAnalytics will first be fully initialized when you have set the custom id. No events can be sent before GameAnalytics is fully initialized. 
 
 ######Use manual session handling
-Read more about sessions [here](Session Handling) including **manual session handling**.
+If enabled manual session handling will be enabled automatically just before initialization. To manual enable or disable session handling later on call this:
+``` c-sharp
+ GameAnalytics.SetEnabledManualSessionHandling(true);
+```
 
+Read more about sessions [here](Session Handling) including **manual session handling**.
 
 <br>
 ######Submit Errors
