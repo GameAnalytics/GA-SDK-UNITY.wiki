@@ -70,6 +70,9 @@ Use the following piece of code to set the custom user id:
 > :information_source:  
 > When using custom id you need to remember GameAnalytics will first be fully initialized when you have set the custom id. No events can be sent before GameAnalytics is fully initialized. 
 
+######Use manual session handling
+Read more about sessions [here](Session Handling) including **manual session handling**.
+
 
 <br>
 ######Submit Errors
