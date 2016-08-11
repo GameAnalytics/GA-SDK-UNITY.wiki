@@ -53,7 +53,7 @@ When submitting resource events you specify a **resource currency** and **resour
 <br>
 ##Advanced
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/advanced.png?b=3&b=f)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/advanced.png?b=4&b=f)
 
 ####Advanced Settings
 
