@@ -33,4 +33,8 @@ Extras
 ----------------------------------
 - [Playmaker](Playmaker)
 
+HOW DOES IT WORK?
+----------------------------------
+- [Session Handling](Session Handling)
+
 <hr>
