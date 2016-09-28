@@ -4,7 +4,7 @@ To access settings you need to locate and select the **Settings** GameObject. Se
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)
 
 ###Settings for Unity 4.6.x when targeting mobile platforms
-You need to tell the GameAnalytics SDK that you are targeting mobile platforms when using the package for Unity 4.6.x. Go to **Window → GameAnalytics → Exclude GA Mono DLLs**. When switching to targeting other platform than mobile simply select the **Include GA Mono DLLs option**.
+You need to tell the GameAnalytics SDK that you are targeting mobile platforms when using the package for Unity 4.6.x. Go to **Window → GameAnalytics → Exclude GA Mono DLLs**. When switching to targeting other platform than mobile simply select the **Include GA Mono DLLs** option.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Exclude+Mono+DLLs.png)
 
