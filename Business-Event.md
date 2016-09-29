@@ -10,7 +10,7 @@ Business events are used to track in-app purchases with real money.
 
 >:warning: <br>
 > Some configuration is needed before receipt validation will be active.  
-> Read information about validation abd requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
+> Read information about validation and requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
 
 Receipt validation in Unity is supported for the following stores.
  - **App Store** (iOS)
