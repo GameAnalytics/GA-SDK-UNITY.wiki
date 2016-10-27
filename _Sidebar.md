@@ -12,6 +12,7 @@ PLATFORM BUILDS
 - [iOS Build](iOS Build)
 - [Android Build](Android Build)
 - [UWP Build](UWP Build)
+- [Windows Universal 8 Build](Windows Universal 8 Build)
 
 ADDING EVENTS
 ----------------------------------
