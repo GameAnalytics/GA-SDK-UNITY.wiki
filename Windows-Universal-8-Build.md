@@ -1,0 +1,7 @@
+Remember to add the following to your package manifest file:
+
+``` xml
+<Dependencies> 
+    <PackageDependency Name="Microsoft.VCLibs.140.00" MinVersion="14.0.0.0" /> 
+</Dependencies> 
+```
