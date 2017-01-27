@@ -13,6 +13,7 @@ PLATFORM BUILDS
 - [Android Build](Android Build)
 - [UWP Build](UWP Build)
 - [Windows Universal 8 Build](Windows Universal 8 Build)
+- [Tizen Build](Tizen Build)
 
 ADDING EVENTS
 ----------------------------------
