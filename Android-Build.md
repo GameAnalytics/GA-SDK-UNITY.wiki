@@ -28,4 +28,4 @@ This approach should work with any plugin that includes the Google Play Services
 
 
 <br><br>
-[**NEXT &nbsp;→**](About Events)
+[**NEXT &nbsp;→**](UWP Build)
