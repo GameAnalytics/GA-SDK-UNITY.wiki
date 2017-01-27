@@ -8,4 +8,4 @@ Remember to add the following to your package manifest file:
 ```
 
 <br><br>
-[**NEXT &nbsp;→**](Windows Universal 8 Build)
+[**NEXT &nbsp;→**](Tizen Build)
