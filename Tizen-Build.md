@@ -3,4 +3,4 @@ Add the following capabilities under Tizen settings in Unity (under Publishing s
 - Internet
 
 <br><br>
-[**NEXT &nbsp;→**](Tizen Build)
+[**NEXT &nbsp;→**](About Events)
