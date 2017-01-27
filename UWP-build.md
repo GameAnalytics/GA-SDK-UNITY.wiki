@@ -1,4 +1,4 @@
 Remember to add InternetClient capability under Player Settings in Unity.
 
 <br><br>
-[**NEXT &nbsp;→**](UWP Build)
+[**NEXT &nbsp;→**](Windows Universal 8 Build)
