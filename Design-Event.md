@@ -10,7 +10,7 @@ GameAnalytics.NewDesignEvent (string eventName, float eventValue)
 
 Field        | Type       | Required  | Description
 ------------ | ---------- | --------- | -------------
-eventName    | string     | yes       | The event string can have 1 to 5 parts. The parts are separated by ':' with a max length of 64 each.  <br>e.g. "world1:kill:robot:laser"
+eventName    | string     | yes       | The event string can have 1 to 5 parts. The parts are separated by ':' with a max length of 64 each.  <br>e.g. `"world1:kill:robot:laser"`
 eventValue   | float      | no        | Number value of event.
 
 <br>
