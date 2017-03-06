@@ -65,7 +65,7 @@ The method **NewBusinessEventIOSAutoFetchReceipt** will attempt to locate the la
 <br>
 ###How to get receipts when using Unity IAP service
 
-The ```IStoreController``` controller that you used to initialise the Unity IAP service contains all the products available for purchase declared by you as well as the receipts.
+The ```IStoreController``` object that you used to initialise the Unity IAP service contains all the products available for purchase declared by you as well as the receipts.
 
 The receipts can be accessed as following:
 
