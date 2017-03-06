@@ -62,5 +62,26 @@ The method **NewBusinessEventIOSAutoFetchReceipt** will attempt to locate the la
 > :information_source:  
 > Read more information about the business event [here](http://www.gameanalytics.com/docs/ga-data/).
 
+<br>
+###Using Unity IAP platform
+
+The ```IStoreController``` controller that you used to initialise the Unity IAP service contains all the products available for purchase declared by you as well as the receipts.
+
+The receipts can be accessed as following:
+
+```
+	private IStoreController controller;
+	private IExtensionProvider extensions;
+..
+// how to access the receipt of a product
+		foreach (var product in controller.products.all) {
+			string receipt = product.receipt;
+		}
+```
+
+On *iOS* you need to send the entire payload while for *Android* we should receive only the contents of the json field inside the payload. Information about these can be found in the Unity documentation about the [receipts](https://docs.unity3d.com/Manual/UnityIAPPurchaseReceipts.html).
+
+> :warning: We do not support purchase validation for any of the other platforms listed by Unity (Mac App store or Windows store).
+
 <br><br>
 [**NEXT &nbsp;→**](Resource Event)
