@@ -63,7 +63,7 @@ The method **NewBusinessEventIOSAutoFetchReceipt** will attempt to locate the la
 > Read more information about the business event [here](http://www.gameanalytics.com/docs/ga-data/).
 
 <br>
-###Using Unity IAP platform
+###How to get receipts when using Unity IAP service
 
 The ```IStoreController``` controller that you used to initialise the Unity IAP service contains all the products available for purchase declared by you as well as the receipts.
 
