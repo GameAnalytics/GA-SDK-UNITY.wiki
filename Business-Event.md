@@ -90,7 +90,6 @@ The receipts can be accessed as following:
 	private IStoreController controller;
 	private IExtensionProvider extensions;
 ..
-// how to access the receipt of a product
 		foreach (var product in controller.products.all) {
 			string receipt = product.receipt;
 		}
