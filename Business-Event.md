@@ -48,7 +48,14 @@ receipt          | base64 string  | The App Store receipt. Null allowed.<br>Read
   
 Android - Google Play Fields          | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
-receipt          | string  | INAPP_PURCHASE_DATA.<br>Null allowed.<br>Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).| null
+receipt          | string  | INAPP_PURCHASE_DATA.<br>Null allowed.<br>Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).| ```{
+    "orderId": "<order_id>",
+    "packageName": "<package_name>",
+    "productId": "<product_id>",
+    "purchaseTime": 1464080095335,
+    "purchaseState": 0,
+    "purchaseToken": "<purcahse_token>"
+}```
 signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>Read about Android signature [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).| null
 
 <br>
