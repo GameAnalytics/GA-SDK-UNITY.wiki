@@ -61,7 +61,8 @@ signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>
     "purchaseTime": 1464080095335,
     "purchaseState": 0,
     "purchaseToken": "<purcahse_token>"
-}```
+}
+```
 
 <br>
 > :warning: 
