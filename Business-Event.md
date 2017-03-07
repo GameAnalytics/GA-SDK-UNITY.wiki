@@ -40,9 +40,9 @@ cartType         | string  | The game location of the purchase.<br>Max 10 unique
 
 <br>
 
-iOS Fields          | Type    | Description | Example
-:--------------- | :------ | :------------- | :----------
-receipt          | base64 string  | The App Store receipt. Null allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). | null
+iOS Fields          | Type    | Description 
+:--------------- | :------ | :------------- 
+receipt          | base64 string  | The App Store receipt. Null allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). 
 
 <br>
   
