@@ -46,9 +46,15 @@ receipt          | base64 string  | The App Store receipt. Null allowed.<br>Read
 
 <br>
   
-Android - Google Play Fields          | Type    | Description | Example
-:--------------- | :------ | :------------- | :----------
-receipt          | string  | INAPP_PURCHASE_DATA.<br>Null allowed.<br>Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).| ```{
+Android - Google Play Fields          | Type    | Description
+:--------------- | :------ | :------------- 
+receipt          | string  | INAPP_PURCHASE_DATA.<br>Null allowed.<br>Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
+signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>Read about Android signature [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
+
+###Android receipt contents
+
+```
+{
     "orderId": "<order_id>",
     "packageName": "<package_name>",
     "productId": "<product_id>",
@@ -56,7 +62,10 @@ receipt          | string  | INAPP_PURCHASE_DATA.<br>Null allowed.<br>Read about
     "purchaseState": 0,
     "purchaseToken": "<purcahse_token>"
 }```
-signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>Read about Android signature [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).| null
+
+<br>
+> :warning: 
+> The receipt assigned to the Android business event method should not be base64 encoded. The GameAnalytics Android library will encode the receipt for you.
 
 <br>
 ### iOS with AutoFetchReceipt
