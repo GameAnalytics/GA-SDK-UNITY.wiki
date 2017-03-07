@@ -58,9 +58,9 @@ signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>
     "orderId": "<order_id>",
     "packageName": "<package_name>",
     "productId": "<product_id>",
-    "purchaseTime": 1464080095335,
+    "purchaseTime": 1484080095335,
     "purchaseState": 0,
-    "purchaseToken": "<purcahse_token>"
+    "purchaseToken": "<purchase_token>"
 }
 ```
 
