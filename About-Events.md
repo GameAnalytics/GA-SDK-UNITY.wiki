@@ -12,7 +12,7 @@ But also provide more flexibility in the **design** event specifying custom even
 
 Games are different! Therefore the events that make sense to track will be different.  
 
-<br>
+ 
 > :warning:  
 > Event id's are strings separated by colons defining an event hierarchy - like `"kill:robot:large"`.  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
@@ -29,10 +29,10 @@ Games are different! Therefore the events that make sense to track will be diffe
 >  
 > The maximum amount of unique nodes generated should be around 10k.  
 
-<br>
+ 
 > :information_source:  
-> Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).<br>
+> Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/). 
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
-<br><br>
-[**NEXT &nbsp;→**](Business Event)
+ 
+[**NEXT &nbsp;→**](Business-Event)
