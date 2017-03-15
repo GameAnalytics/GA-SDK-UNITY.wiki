@@ -1,4 +1,4 @@
-##Progression Events
+## Progression Events
 
 Progression events are used to measure player progression in the game. They follow a 3 tier hierarchy structure (world, level and phase) to indicate a player's path or place.
 
