@@ -7,5 +7,5 @@ Remember to add the following to your package manifest file:
 </Dependencies> 
 ```
 
-<br><br>
+ 
 [**NEXT &nbsp;→**](Tizen Build)
