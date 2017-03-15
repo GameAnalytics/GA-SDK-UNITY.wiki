@@ -8,4 +8,4 @@ Remember to add the following to your package manifest file:
 ```
 
  
-[**NEXT &nbsp;→**](Tizen Build)
+[**NEXT &nbsp;→**](Tizen-Build)
