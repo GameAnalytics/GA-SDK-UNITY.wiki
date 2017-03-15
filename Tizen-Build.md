@@ -2,5 +2,5 @@ Add the following capabilities under Tizen settings in Unity (under Publishing s
 - NetworkGet
 - Internet
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+  
+[**NEXT &nbsp;→**](About-Events)
