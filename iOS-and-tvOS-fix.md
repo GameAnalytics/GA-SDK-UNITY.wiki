@@ -14,5 +14,5 @@ In your project file hierarchy navigate to **/Plugins/tvOS/** and select each fi
 
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/iostvosfix.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
 
-<br><br>
-[**NEXT &nbsp;→**](Sign up and login)
+  
+[**NEXT &nbsp;→**](Sign-up-and-login)
