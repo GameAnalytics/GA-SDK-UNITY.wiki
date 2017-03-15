@@ -1,11 +1,11 @@
 By default the SDK will handle session start/end **automatically**, but it is also possible to **manually control** this yourself.
 
-<br>
+ 
 > :warning: 
-> <br>Be aware that the initialization will **always** automatically start the first session even with manual session handling.
+>  Be aware that the initialization will **always** automatically start the first session even with manual session handling.
 
-<br>
-##Automatic session handling
+ 
+## Automatic session handling
 The automatic session handling will track the focused time the user is spending in your game - from game launch to the user leaving the game.
 
 **session start**  
@@ -16,7 +16,7 @@ A session will end **once the game is going to homescreen** (or is not visible a
 
 It will end the session at once if the application received the **onStop** event from the **game activity**. It can also end the session if **onPause** event was received and 90 seconds have passed (sometimes only the **onPause** will trigger even though the user left the app).
 
-##Manual session handling
+## Manual session handling
 The automatic session handling only works if the game is contained in **one activity**.  
 
 It will then handle session end and start based on the events on that single activity. This behavior is common (having one activity) but some games define multiple activities and this automatic session handling will not work in an optimal way.  
@@ -30,11 +30,11 @@ GameAnalytics.setEnabledManualSessionHandling(true);
 You will then need to call **endSession** and **startSession** at the appropriate times.  
 
 > :warning: 
-> <br>With manual session handling it is recommended to also call **endSession** when the game activity event **onStop** is fired. This will ensure a correct session close when users click the home or on/off button.  
+>  With manual session handling it is recommended to also call **endSession** when the game activity event **onStop** is fired. This will ensure a correct session close when users click the home or on/off button.  
 
 
-<br>
-###endSession()  
+  
+### endSession()  
 
 ``` java 
 GameAnalytics.endSession();
@@ -45,8 +45,8 @@ This will end a session if:
 - a session **is active**
 - SDK is initialized (initialize will start a session automatically)
 
-<br>
-###startSession()  
+ 
+### startSession()  
 
 ``` java 
 GameAnalytics.startSession();
@@ -58,7 +58,7 @@ This will start a new session if:
 
 If a current session is active then it will **end the current session and start a new one**.  
 
-<br>
+ 
 ## Behind the scenes
 This is what happens when the session is starting or ending.  
 
