@@ -1,4 +1,4 @@
-##Settings  
+## Settings  
 To access settings you need to locate and select the **Settings** GameObject. Settings can be found under Resources/GameAnalytics or by going to the menu **Window → GameAnalytics → Select Settings**.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/select_settings.png)
@@ -8,8 +8,8 @@ You need to tell the GameAnalytics SDK that you are targeting mobile platforms w
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Exclude+Mono+DLLs.png)
 
-<br>
-##Account
+ 
+## Account
 On the account tab you can **sign up** or **login** to a GameAnalytics account directly in the editor.
 
 > :information_source: <br>
