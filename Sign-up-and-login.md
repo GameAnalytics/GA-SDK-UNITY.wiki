@@ -9,7 +9,7 @@ To use GameAnalytics you need a **game key** and a **game secret** for each plat
 
 It's possible to **sign up** and **login** in the Unity editor.
 
-##Sign up
+## Sign up
 To signup in the editor click the **Sign up** button in the Settings.  
 During this process an account will be created with a studio containing one game.  
 You will be automatically logged in afterwards.
@@ -29,5 +29,5 @@ After login you can select a studio/game/platform from dropdown elements. When s
 > Once a game has been created it can take a few minutes before the GameAnalytics servers will accept events for that game.  
 > You can of course always create games manually in our [tool](http://go.gameanalytics.com) and locate the keys in the game settings.
 
-<br><br>
+ 
 [**NEXT &nbsp;→**](Settings)
