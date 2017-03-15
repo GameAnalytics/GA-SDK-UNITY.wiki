@@ -8,7 +8,7 @@ Business events are used to track in-app purchases with real money.
 >  
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.
 
->:warning: <br>
+>:warning:  
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation and requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
 
@@ -16,7 +16,7 @@ Receipt validation in Unity is supported for the following stores.
  - **App Store** (iOS)
  - **Google Play Store** (Android)
 
-<br>
+ 
 Add a business event with validation. Examples for iOS / Android.
 ``` C#
 // Android - Google Play
@@ -28,7 +28,7 @@ GameAnalytics.NewBusinessEventIOS (string currency, int amount, string itemType,
 // iOS - with autoFetchReceipt
 GameAnalytics.NewBusinessEventIOSAutoFetchReceipt (string currency, int amount, string itemType, string itemId, string cartType)
 ```
-<br>
+ 
 
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
@@ -36,20 +36,20 @@ currency         | string  | Currency code in ISO 4217 format. | USD
 amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
-cartType         | string  | The game location of the purchase.<br>Max 10 unique values. | EndOfLevel
+cartType         | string  | The game location of the purchase.Max 10 unique values. | EndOfLevel
 
-<br>
+ 
 
 iOS Fields          | Type    | Description 
 :--------------- | :------ | :------------- 
-receipt          | base64 string  | The App Store receipt. Null allowed.<br>Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). 
+receipt          | base64 string  | The App Store receipt. Null allowed.Read about App Store receipt [here](https://developer.apple.com/library/ios/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html). 
 
-<br>
+ 
   
 Android - Google Play Fields          | Type    | Description
 :--------------- | :------ | :------------- 
-receipt          | string  | INAPP_PURCHASE_DATA.<br>Null allowed.<br>Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
-signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>Read about Android signature [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
+receipt          | string  | INAPP_PURCHASE_DATA. Null allowed. Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
+signature          | base64 string  | INAPP_DATA_SIGNATURE. Null allowed. Read about Android signature [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
 
 ###Android receipt contents
 
@@ -64,23 +64,23 @@ signature          | base64 string  | INAPP_DATA_SIGNATURE.<br>Null allowed.<br>
 }
 ```
 
-<br>
+
 > :warning: 
 > The receipt assigned to the Android business event method should not be base64 encoded. The GameAnalytics Android library will encode the receipt for you.
 
-<br>
+
 ### iOS with AutoFetchReceipt
 The method **NewBusinessEventIOSAutoFetchReceipt** will attempt to locate the latest receipt in iOS native code and submit the event if found. **iOS7+** only.
 
 > :warning:  
 > The method **NewBusinessEventIOSAutoFetchReceipt** will ignore business events on devices below **iOS7**. Specify the receipt manually to support older iOS versions.
 
-<br>
+
 > :information_source:  
 > Read more information about the business event [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br>
-###How to get receipts when using Unity IAP service
+
+### How to get receipts when using Unity IAP service
 
 The ```IStoreController``` object that you used to initialise the Unity IAP service contains all the products available for purchase declared by you as well as the receipts.
 
@@ -99,5 +99,5 @@ On *iOS* you need to send the entire payload while for *Android* we should recei
 
 > :warning: We do not support purchase validation for any of the other platforms listed by Unity (Mac App store or Windows store).
 
-<br><br>
-[**NEXT &nbsp;→**](Resource Event)
+  
+[**NEXT &nbsp;→**](Resource-Event)
