@@ -6,7 +6,7 @@ To add a progression event call the following function:
 ``` C#
 GameAnalytics.NewProgressionEvent(GA_Progression.GAProgressionStatus progressionStatus, string progression01, string progression02, string progression03, int score)
 ```
-<br>
+ 
 
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
@@ -16,9 +16,9 @@ progression02        | string   | no        | 2nd progression (e.g. level01).
 progression03        | string   | no        | 3rd progression (e.g. phase01).
 score                | int      | no        | The player's score.
 
-<br>
+ 
 > :information_source:  
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Error Event)
+  
+[**NEXT &nbsp;→**](Error-Event)
