@@ -20,7 +20,7 @@ After you have signed up you will be asked to create a game. If your game is alr
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/appfigures_search.png?) ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/add_game_appfigures.png)
 
-##Login
+## Login
 To login click the **Login** button in Settings and enter your credentials.
 
 After login you can select a studio/game/platform from dropdown elements. When selected the **game key** and **secret key** will be automatically fetched and configured.
