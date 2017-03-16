@@ -51,7 +51,7 @@ Android - Google Play Fields          | Type    | Description
 receipt          | string  | INAPP_PURCHASE_DATA. Null allowed. Read about Android receipt [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
 signature          | base64 string  | INAPP_DATA_SIGNATURE. Null allowed. Read about Android signature [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent).
 
-###Android receipt contents
+### Android receipt contents
 
 ```
 {
