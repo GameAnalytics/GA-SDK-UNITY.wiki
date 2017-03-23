@@ -95,6 +95,8 @@ The receipts can be accessed as following:
 		}
 ```
 
+For parsing the receipt JSON and getting the data listed under the `json` field we recommend a JSON parser such as [JSON Object](https://www.assetstore.unity3d.com/en/#!/content/710).
+
 On *iOS* you need to send the entire payload while for *Android* we should receive only the contents of the json field inside the payload. Information about these can be found in the Unity documentation about the [receipts](https://docs.unity3d.com/Manual/UnityIAPPurchaseReceipts.html).
 
 > :warning: We do not support purchase validation for any of the other platforms listed by Unity (Mac App store or Windows store).
