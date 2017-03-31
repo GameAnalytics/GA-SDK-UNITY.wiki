@@ -26,6 +26,13 @@ Another option is to delete the following two files that comes with the GameAnal
 
 This approach should work with any plugin that includes the Google Play Services library.
 
+## Exclude Google Play Services libraries
+To exclude Google Play Services libraries (only relevant for markets where Google Play is not allowed for example in China) to you need to click on the following menu item: 
 
+**Window -> GameAnalytics -> Exclude Google Play Services libraries (Android only)**
+
+To include the libraries again you can click on the following menu item: 
+
+**Window -> GameAnalytics -> Include Google Play Services libraries (Android only)**
   
 [**NEXT &nbsp;→**](UWP-Build)
