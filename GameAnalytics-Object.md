@@ -35,10 +35,10 @@ Warning/GameAnalytics: Could not add design event: Datastore not initialized
 ``` 
  
  
-> ⚠️ :  
+> ⚠️   
 > No events are actually being generated in the Editor. You need to build and run the game for the platform of your interest.
 
-> ℹ️ :
+> ℹ️ 
 > Read more about Unity execution order [here](http://docs.unity3d.com/Manual/ExecutionOrder.html). 
 
 
