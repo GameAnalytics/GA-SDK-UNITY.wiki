@@ -5,6 +5,7 @@ GameAnalytics Unity SDK is available either as a **Unity package** or directly f
 > Do this by deleting the old version of the package files from your project before importing.
 
 > ℹ️ 
+>
 > At this stage you should make sure the Unity environment has been already configured with the modules for the platforms you are targeting. If you are targeting iOS, this is a good time to go to **Build Settings** > **iOS** and make sure the iOS module is loaded and you can create iOS builds. 
 
 ## Unity package download
