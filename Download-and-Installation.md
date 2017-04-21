@@ -1,6 +1,7 @@
 GameAnalytics Unity SDK is available either as a **Unity package** or directly from the Github repository.
 
-> :warning:   
+> :warning:
+>   
 > The Unity package importer can only add/update files and deprecated files might remain. If you experience any issues then perform a **clean** import. 
 > Do this by deleting the old version of the package files from your project before importing.
 
