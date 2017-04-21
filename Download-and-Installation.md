@@ -18,7 +18,8 @@ Leave all the files checked and click “Import”.
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/import.png)  
 
 ## Repository download
-You can also download all the files directly from the repository. Use the "Download ZIP" button.  
+You can also download all the files directly from the repository. Use the "Download ZIP" button.
+At this stage you should make sure the Unity environment has been already configured with the modules for the platforms you are targeting. If you are targeting iOS, this is a good time to go to *Build Settings > iOS* and make sure the module is loaded and you can deploy iOS builds. 
 Unzip files and copy them all into the "Assets" folder in your Unity project.
 
 ## Verify installation
