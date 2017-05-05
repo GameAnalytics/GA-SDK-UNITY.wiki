@@ -16,7 +16,14 @@ progression02        | string   | no        | 2nd progression (e.g. level01).
 progression03        | string   | no        | 3rd progression (e.g. phase01).
 score                | int      | no        | The player's score.
 
- 
+> ⚠️ 
+> If you do not need `progression02` or `progression03` do not make any references to these parameters when calling the method. Below you can learn from an example of progression event that uses only `progression01` and `progression02`:
+
+``` C#
+GameAnalytics.NewProgressionEvent (GAProgressionStatus.Complete, "Level", "10", score);
+```
+
+
 > :information_source:  
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
