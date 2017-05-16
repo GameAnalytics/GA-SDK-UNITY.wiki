@@ -6,7 +6,7 @@ GameAnalytics is set up to work with PlayMaker to make it as easy as possible fo
 
 You need to tell our SDK that it will be used with Playmaker. To do so you need to toggle the SDK scripts by clicking `Window>GameAnalytics>PlayMaker>Toggle Scripts`.
 
-[Toggle Scripts](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker1.png)
+![Toggle Scripts](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker1.png)
 
 
 > ⚠️  
@@ -16,11 +16,11 @@ You need to tell our SDK that it will be used with Playmaker. To do so you need 
 
 At this stage a new category for Actions named GameAnalytics should pop-up in the PlayMaker Actions list used for when adding an action to a state.
 
-[Actions list](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker2.png)
+![Actions list](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker2.png)
 
 When using GameAnalytics actions you may notice that some of the parameters are mandatory while others can be set to none. **Follow closely our documentation about each event type before diving in the actions.**
 
-[Actions usage](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker3.png)
+![Actions usage](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker3.png)
 
 > ℹ️ 
 > For better understanding how to use GameAnalytics please read our guidelines about the [implementation process](http://www.gameanalytics.com/docs/implementing-your-tracking) and their effect in the tool.
