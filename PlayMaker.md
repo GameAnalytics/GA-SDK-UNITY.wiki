@@ -9,7 +9,8 @@ You need to tell our SDK that it will be used with Playmaker. To do so you need 
 ![Toggle Scripts](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker1.png)
 
 
-> ⚠️  
+> ⚠️ 
+> 
 > Make sure at this stage PlayMaker is added to Unity
 
 ### Using the SDK with PlayMaker
@@ -23,7 +24,8 @@ When using GameAnalytics actions you may notice that some of the parameters are 
 ![Actions usage](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker3.png)
 
 > ℹ️ 
-> For better understanding how to use GameAnalytics please read our guidelines about the [implementation process](http://www.gameanalytics.com/docs/implementing-your-tracking) and their effect in the tool.
+>
+> In order to better understand how to use GameAnalytics please read our guidelines about the [implementation process](http://www.gameanalytics.com/docs/implementing-your-tracking) and their effect in the tool.
 
 
 [**NEXT &nbsp;→**](Session-handling)
