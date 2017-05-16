@@ -4,7 +4,7 @@ GameAnalytics is set up to work with PlayMaker to make it as easy as possible fo
 
 ### Activating the SDK for PlayMaker
 
-You need to tell our SDK that it will be used with Playmaker. To do so you need to toggle the SDK scripts by clicking `Window>GameAnalytics>PlayMaker>Toggle Scripts`.
+You need to tell our SDK that it will be used with PlayMaker. To do so you need to toggle the SDK scripts by clicking `Window>GameAnalytics>PlayMaker>Toggle Scripts`.
 
 ![Toggle Scripts](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker1.png)
 
