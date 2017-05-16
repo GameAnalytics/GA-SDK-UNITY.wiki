@@ -19,7 +19,7 @@ At this stage a new category for Actions named GameAnalytics should pop-up in th
 
 ![Actions list](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker2.png)
 
-When using GameAnalytics actions you may notice that some of the parameters are mandatory while others can be set to none. **Follow closely our documentation about each event type ([Business](Business), [Design](Design), [Progression](Progression), [Resource](Resource) and [Error](Error)) before using the actions.**
+When using GameAnalytics actions you may notice that some of the parameters are mandatory while others can be set to none. **Follow closely our documentation about each event type ([Business](Business-Event), [Design](Design-Event), [Progression](Progression-Event), [Resource](Resource-Event) and [Error](Error-Event)) before using the actions.**
 
 ![Actions usage](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker3.png)
 
