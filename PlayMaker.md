@@ -11,7 +11,7 @@ You need to tell our SDK that it will be used with Playmaker. To do so you need 
 
 > ⚠️ 
 > 
-> Make sure at this stage PlayMaker is added to Unity
+> Make sure at this stage PlayMaker is already added to Unity.
 
 ### Using the SDK with PlayMaker
 
