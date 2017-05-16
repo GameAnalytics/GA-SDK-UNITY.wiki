@@ -34,7 +34,7 @@ ADDITIONAL CALLS
 
 Extras
 ----------------------------------
-- [Playmaker](Playmaker)
+- [PlayMaker](Playmaker)
 
 HOW DOES IT WORK?
 ----------------------------------
