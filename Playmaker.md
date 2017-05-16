@@ -1,8 +1,29 @@
-## Playmaker
+## PlayMaker
 
-GameAnalytics is set up to work with Playmaker to make it as easy as possible for you to send events, using the visual playmaker scripting tools.
+GameAnalytics is set up to work with PlayMaker to make it as easy as possible for you to send events, using the visual playmaker scripting tools. At this stage you should have already gone through the regular setup of the SDK described in the Setup section starting with the [Download and installation](download-and-installation) page.
 
-For more information on GameAnalytics integration with Playmaker go <a href="https://hutonggames.fogbugz.com/default.asp?W1170">here</a>.
-For more information on Playmaker go <a href="http://www.hutonggames.com/">here</a>.
+### Activating the SDK with PlayMaker
+
+You need to tell our SDK that it will be used with Playmaker. To do so you need to toggle the SDK scripts by clicking `Window>GameAnalytics>PlayMaker>Toggle Scripts`.
+
+[Toggle Scripts](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker1.png)
+
+
+> ⚠️  
+> Make sure at this stage PlayMaker is added to Unity
+
+### Using the SDK with PlayMaker
+
+At this stage a new category for Actions named GameAnalytics should pop-up in the PlayMaker Actions list used for when adding an action to a state.
+
+[Actions list](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker2.png)
+
+When using GameAnalytics actions you may notice that some of the parameters are mandatory while others can be set to none. **Follow closely our documentation about each event type before diving in the actions.**
+
+[Actions usage](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/Playmaker3.png)
+
+> ℹ️ 
+> For better understanding how to use GameAnalytics please read our guidelines about the [implementation process](http://www.gameanalytics.com/docs/implementing-your-tracking) and their effect in the tool.
+
 
 [**NEXT &nbsp;→**](Session-handling)
