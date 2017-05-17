@@ -23,7 +23,7 @@ When using GameAnalytics actions you may notice that some of the parameters are 
 
 > ℹ️ 
 >
-> In order to better understand how to use GameAnalytics please read our guidelines about the [implementation process](http://www.gameanalytics.com/docs/implementing-your-tracking) and how the tool reacts to custom events.
+> In order to better understand how to use GameAnalytics please read our guidelines about the [implementation process](http://www.gameanalytics.com/docs/implementing-your-tracking) and how the tool reads custom events.
 
 
 [**NEXT &nbsp;→**](Session-handling)
