@@ -1,5 +1,3 @@
-## PlayMaker
-
 GameAnalytics is set up to work with PlayMaker to make it as easy as possible for you to send events using the visual PlayMaker scripting tools. At this stage you should have already gone through the regular setup of the SDK described in the Setup section of the Wiki, starting with the [Download and installation](download-and-installation) page.
 
 ### Activating the SDK for PlayMaker
