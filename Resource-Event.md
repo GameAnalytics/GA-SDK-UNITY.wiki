@@ -11,9 +11,9 @@ GameAnalytics.NewResourceEvent (GA_Resource.GAResourceFlowType flowType, string 
 Field        | Type    | Required  | Description
 ------------ | ------- | --------- | -------------
 flowType     | enum    | yes       | Add (source) or substract (sink) resource.
-currency     | string  | yes       | One of the available currencies set in GA_Settings (Setup tab).This string can only contain [A-Za-z] characters.
+currency     | string  | yes       | ⚠️  One of the available currencies set in the Settings object under Assets/Resources/GameAnalytics.This string can only contain [A-Za-z] characters.
 amount       | float   | yes       | Amount sourced or sinked.
-itemType     | string  | yes       | One of the available item types set in GA_Settings (Setup tab).
+itemType     | string  | yes       | ⚠️  One of the available item types set in the Settings object under Assets/Resources/GameAnalytics.
 itemId       | string  | yes       | Item id (string max length=32)
 
  
