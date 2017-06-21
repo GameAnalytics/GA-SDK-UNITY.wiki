@@ -82,7 +82,7 @@ If enabled manual session handling will be enabled automatically just before ini
 ```
 
  
-Read more about sessions [here](Session Handling) including **manual session handling**.
+Read more about sessions [here](Session-Handling) including **manual session handling**.
 
  
 ###### Submit Errors
