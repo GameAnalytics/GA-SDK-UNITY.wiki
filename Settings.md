@@ -13,7 +13,7 @@ You need to tell the GameAnalytics SDK that you are targeting mobile platforms w
 On the account tab you can **sign up** or **login** to a GameAnalytics account directly in the editor.
 
 > :information_source: 
-> Read [here](Sign up and login) about signup and login through the editor.
+> Read [here](Sign-up-and-login) about signup and login through the editor.
 
  
 ## Setup
