@@ -12,7 +12,7 @@ This is easily fixed however.
 
 In your project file hierarchy navigate to **/Plugins/tvOS/** and select each file. In the inspector window view the list of the platforms that this file will be included in. Select only **tvOS** for these files.  
 
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/iostvosfix.png)](http://download.gameanalytics.com/unity/GA_SDK_UNITY.unitypackage) 
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_unity/iostvosfix.png)
 
   
 [**NEXT &nbsp;→**](Sign-up-and-login)
