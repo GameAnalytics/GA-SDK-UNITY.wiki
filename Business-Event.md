@@ -30,7 +30,9 @@ GameAnalytics.NewBusinessEventIOS (string currency, int amount, string itemType,
 #endif
 
 // iOS - with autoFetchReceipt
+#if (UNITY_IOS)
 GameAnalytics.NewBusinessEventIOSAutoFetchReceipt (string currency, int amount, string itemType, string itemId, string cartType)
+#endif
 ```
  
 
