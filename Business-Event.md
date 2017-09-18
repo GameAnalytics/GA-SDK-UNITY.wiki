@@ -20,10 +20,14 @@ Receipt validation in Unity is supported for the following stores.
 Add a business event with validation. Examples for iOS / Android.
 ``` C#
 // Android - Google Play
+#if (UNITY_ANDROID)
 GameAnalytics.NewBusinessEventGooglePlay (string currency, int amount, string itemType, string itemId, string cartType, string receipt, string signature)
+#endif
 
 // iOS - with receipt
+#if (UNITY_IOS)
 GameAnalytics.NewBusinessEventIOS (string currency, int amount, string itemType, string itemId, string cartType, string receipt)
+#endif
 
 // iOS - with autoFetchReceipt
 GameAnalytics.NewBusinessEventIOSAutoFetchReceipt (string currency, int amount, string itemType, string itemId, string cartType)
